@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="700" viewBox="0 0 1120 700">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6" fill="none" stroke="#334155" stroke-width="1.5"/></marker></defs>
+<rect width="1120" height="700" fill="white"/><style>text{font-family:Arial,sans-serif;fill:#172033}.h{fill:#dbeafe;stroke:#334155;stroke-width:2}.b{fill:#f8fafc;stroke:#334155;stroke-width:2}.n{font-size:17px;font-weight:bold}.t{font-size:14px}.l{stroke:#334155;stroke-width:2;fill:none;marker-end:url(#a)}.d{stroke-dasharray:7 5}</style>
+<text x="560" y="42" text-anchor="middle" font-size="26" font-weight="bold">Role Object – Diagrama de clases</text>
+<g transform="translate(70,125)"><rect class="h" width="280" height="48"/><rect class="b" y="48" width="280" height="145"/><text class="n" x="140" y="30" text-anchor="middle">UsuarioTienda</text><text class="t" x="12" y="78">- identificador: String</text><text class="t" x="12" y="102">- nombre: String</text><text class="t" x="12" y="126">- roles: Map</text><text class="t" x="12" y="153">+ agregarRol() / quitarRol()</text><text class="t" x="12" y="177">+ obtenerRol() / tieneRol()</text></g>
+<g transform="translate(455,125)"><rect class="h" width="250" height="48"/><rect class="b" y="48" width="250" height="110"/><text class="n" x="125" y="30" text-anchor="middle">RolTienda</text><text class="t" x="125" y="78" text-anchor="middle">&lt;&lt;interfaz&gt;&gt;</text><text class="t" x="12" y="105">+ obtenerNombre()</text><text class="t" x="12" y="132">+ ejecutar()</text></g>
+<g transform="translate(830,70)"><rect class="h" width="230" height="48"/><rect class="b" y="48" width="230" height="95"/><text class="n" x="115" y="30" text-anchor="middle">RolComprador</text><text class="t" x="12" y="78">- servicio, código, cantidad</text><text class="t" x="12" y="108">+ ejecutar()</text></g>
+<g transform="translate(830,290)"><rect class="h" width="230" height="48"/><rect class="b" y="48" width="230" height="95"/><text class="n" x="115" y="30" text-anchor="middle">RolGestorInventario</text><text class="t" x="12" y="78">- servicio, código, cantidad</text><text class="t" x="12" y="108">+ ejecutar()</text></g>
+<g transform="translate(455,450)"><rect class="h" width="250" height="48"/><rect class="b" y="48" width="250" height="90"/><text class="n" x="125" y="30" text-anchor="middle">ServicioTienda</text><text class="t" x="12" y="82">+ realizarCompra()</text><text class="t" x="12" y="108">+ registrarExistencias()</text></g>
+<path class="l" d="M350 205 L455 205"/><text class="t" x="400" y="192" text-anchor="middle">administra *</text>
+<path class="l d" d="M830 145 L705 205"/><text class="t" x="760" y="165">implementa</text>
+<path class="l d" d="M830 365 L705 235"/><text class="t" x="760" y="325">implementa</text>
+<path class="l" d="M580 283 L580 450"/><text class="t" x="592" y="380">utilizado por roles</text>
+<text x="70" y="635" font-size="14" fill="#475569">Una entidad mantiene su identidad y puede contener varios objetos de rol al mismo tiempo.</text>
+</svg>
